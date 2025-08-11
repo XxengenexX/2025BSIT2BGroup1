@@ -1,0 +1,245 @@
+/* Top Bar  */
+.top_bar {
+  background-color: rgba(130, 147, 251, 1);
+  color: white;
+  padding: 0px 20px;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid white;
+  align-items: flex-end;
+}
+
+.top_bar_logo img {
+  height: 200px;
+  display: block;
+}
+
+.top_bar_links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.top_bar_links a {
+  color: white;
+  text-decoration: none;
+}
+
+.top_bar_links a:hover {
+  text-decoration: underline;
+}
+
+.logo-button img {
+  height: 45px;
+  vertical-align: middle;      
+}
+/* Top Bar  */
+
+
+/* Header */
+  header {
+    background-image: url('HeaderBackground.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 140px;
+    padding: 10px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+   }
+  
+   .profile-info{
+    font-size: 20px;
+   }
+
+   .pagetext{
+    font-size: 20px;
+   }
+
+  .profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+  /* Header */
+
+
+  /* Body */
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+      background: rgba(130, 147, 251, 1);
+      margin: 0;
+    }
+
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 50px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .gallery-container a {
+      color: rgba(130, 147, 251, 1);
+      text-decoration: none;
+    }
+    
+    .about {
+      justify-content: center;
+      display: flex;
+      color: white;
+    }
+
+    .aboutus{
+      background-image: url('about.png');
+      padding: 10px;
+      border: none;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+
+    .missvis{
+      background-image: url('about.png');
+      padding: 10px;
+      border: none;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+
+    .gallery {
+      background: #ffffff;
+      border: 2px solid white;
+      padding: 5px;
+      display: flex;
+      justify-content: space-between;
+      width: 220px;
+      height: 120px;
+      border-radius: 5px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 5);
+      align-self: end;
+      flex-direction: column;
+      font-size: 18px;
+      line-height: 2px;
+    }
+
+    .gallery img {
+      max-width: 50%;
+      max-height: 50%;
+      object-fit: contain;
+      flex-wrap: wrap;
+      border-radius: 5px;
+       display: flex;
+    }
+    /* Body */
+
+    /* Phone View */
+
+    @media (max-width: 1000px) {
+     .gallery-container{
+      grid-template-columns: repeat(2, 1fr);
+      gap: 50px;
+      max-width: 525px;
+      margin: auto;
+     }
+   }
+
+    @media (max-width: 600px) {
+
+    .top_bar {
+    margin: 0;
+    padding: 0;
+    }
+
+    .top_bar_logo img {
+      height: 100px;
+      display: block;
+    }
+
+    .logo-button img {
+      height: 30px;
+      vertical-align: middle;      
+    }
+
+    .top_bar_links {
+      gap: 10px;
+      font-size: 15px;
+      width: 58%;
+    }
+
+    header {
+      font-size: 10px;
+      height: 140px;
+      padding: 5px;
+      margin: 0;
+      width: 100%;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 1px;
+      margin-right: 0px;
+    }
+
+    .profile-info{
+      font-size: 12px;
+    }
+
+    .pagetext{
+    font-size: 12px;
+    }
+
+    .profile img {
+      width: 58px;
+      margin: 5px;
+      height: 50px;
+      border-radius: 50%;
+      border: 2px solid white;
+    }
+
+    body {
+      background-color: rgba(130, 147, 251, 1);
+      padding: 0px;
+      margin: 0px;
+    }
+
+    h2{
+      color: white;
+    }
+    
+     /* body */
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 40px;
+      max-width: 250px;
+      margin: auto;
+      justify-content: center;
+    }
+
+    .gallery {
+      background-color: white;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 1);
+    } 
+
+    .about{
+      margin: 10px;
+    }
+    /* Body */
+
+    /* Phone View */
+}
